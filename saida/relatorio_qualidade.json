@@ -1,0 +1,130 @@
+{
+  "execucao_id": "1df082f9b5507ade",
+  "fontes": {
+    "clientes": "clientes_sujos.csv",
+    "vendas": "vendas_sujas.xlsx"
+  },
+  "clientes": {
+    "lidos": 38,
+    "aceitos": 30,
+    "rejeitados": 6,
+    "duplicados_removidos": 2
+  },
+  "vendas": {
+    "lidos": 100,
+    "aceitos": 90,
+    "rejeitados": 8,
+    "duplicados_removidos": 2
+  },
+  "correcoes": {
+    "canais_normalizados": 68,
+    "datas_normalizadas_para_iso": 90,
+    "emails_normalizados": 10,
+    "textos_com_espacos_ou_caixa_corrigidos": 60,
+    "valores_monetarios_convertidos": 90
+  },
+  "rejeicoes_por_motivo": {
+    "chave_duplicada_conflitante": 2,
+    "cliente_desconhecido": 1,
+    "data_invalida": 2,
+    "email_invalido": 2,
+    "estado_invalido": 1,
+    "nome_ausente": 1,
+    "produto_ausente": 1,
+    "quantidade_invalida": 1,
+    "quantidade_nao_positiva": 2,
+    "valor_invalido": 1
+  },
+  "rejeicoes": [
+    {
+      "origem": "clientes",
+      "linha": 34,
+      "codigo": "CLI-003",
+      "motivo": "chave_duplicada_conflitante"
+    },
+    {
+      "origem": "clientes",
+      "linha": 35,
+      "codigo": "CLI-901",
+      "motivo": "email_invalido"
+    },
+    {
+      "origem": "clientes",
+      "linha": 36,
+      "codigo": "CLI-902",
+      "motivo": "email_invalido"
+    },
+    {
+      "origem": "clientes",
+      "linha": 37,
+      "codigo": "CLI-903",
+      "motivo": "nome_ausente"
+    },
+    {
+      "origem": "clientes",
+      "linha": 38,
+      "codigo": "CLI-904",
+      "motivo": "estado_invalido"
+    },
+    {
+      "origem": "clientes",
+      "linha": 39,
+      "codigo": "CLI-905",
+      "motivo": "data_invalida"
+    },
+    {
+      "origem": "vendas",
+      "linha": 94,
+      "codigo": "VEN-0003",
+      "motivo": "chave_duplicada_conflitante"
+    },
+    {
+      "origem": "vendas",
+      "linha": 95,
+      "codigo": "VEN-9001",
+      "motivo": "quantidade_nao_positiva"
+    },
+    {
+      "origem": "vendas",
+      "linha": 96,
+      "codigo": "VEN-9002",
+      "motivo": "quantidade_nao_positiva"
+    },
+    {
+      "origem": "vendas",
+      "linha": 97,
+      "codigo": "VEN-9003",
+      "motivo": "quantidade_invalida"
+    },
+    {
+      "origem": "vendas",
+      "linha": 98,
+      "codigo": "VEN-9004",
+      "motivo": "valor_invalido"
+    },
+    {
+      "origem": "vendas",
+      "linha": 99,
+      "codigo": "VEN-9005",
+      "motivo": "cliente_desconhecido"
+    },
+    {
+      "origem": "vendas",
+      "linha": 100,
+      "codigo": "VEN-9006",
+      "motivo": "data_invalida"
+    },
+    {
+      "origem": "vendas",
+      "linha": 101,
+      "codigo": "VEN-9007",
+      "motivo": "produto_ausente"
+    }
+  ],
+  "conferencia": {
+    "receita_total_centavos": 16400308,
+    "receita_total_reais": 164003.08,
+    "vendas_orfas": 0
+  },
+  "dados": "Demonstração 100% fictícia. Nenhum dado de cliente e nenhum documento pessoal."
+}

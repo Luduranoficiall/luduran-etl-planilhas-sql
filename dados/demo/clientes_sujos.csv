@@ -1,0 +1,39 @@
+codigo_cliente,nome,email,cidade,estado,data_cadastro
+CLI-001,Empresa Fictícia 01,contato01@empresa-ficticia.example,São José dos Campos,SP,2026-02-02
+CLI-002,Empresa Fictícia 02,contato02@empresa-ficticia.example,Campinas,sp,03-03-2026
+CLI-003,  EMPRESA FICTÍCIA 03  ,CONTATO03@EMPRESA-FICTICIA.EXAMPLE,Mogi das Cruzes,SP,2026/04/04
+ CLI-004 ,Empresa Fictícia 04,contato04@empresa-ficticia.example,Niterói,rj,05/05/2026
+CLI-005,Empresa Fictícia 05,contato05@empresa-ficticia.example, balneário camboriú ,SC,2026-06-06
+CLI-006,  EMPRESA FICTÍCIA 06  ,CONTATO06@EMPRESA-FICTICIA.EXAMPLE,Belo Horizonte,mg,07-07-2026
+CLI-007,Empresa Fictícia 07,contato07@empresa-ficticia.example,São José dos Campos,SP,2026/08/08
+ CLI-008 ,Empresa Fictícia 08,contato08@empresa-ficticia.example,Campinas,sp,09/09/2026
+CLI-009,  EMPRESA FICTÍCIA 09  ,CONTATO09@EMPRESA-FICTICIA.EXAMPLE,Mogi das Cruzes,SP,2026-01-10
+CLI-010,Empresa Fictícia 10,contato10@empresa-ficticia.example, niterói ,rj,11-02-2026
+CLI-011,Empresa Fictícia 11,contato11@empresa-ficticia.example,Balneário Camboriú,SC,2026/03/12
+ CLI-012 ,  EMPRESA FICTÍCIA 12  ,CONTATO12@EMPRESA-FICTICIA.EXAMPLE,Belo Horizonte,mg,13/04/2026
+CLI-013,Empresa Fictícia 13,contato13@empresa-ficticia.example,São José dos Campos,SP,2026-05-14
+CLI-014,Empresa Fictícia 14,contato14@empresa-ficticia.example,Campinas,sp,15-06-2026
+CLI-015,  EMPRESA FICTÍCIA 15  ,CONTATO15@EMPRESA-FICTICIA.EXAMPLE, mogi das cruzes ,SP,2026/07/16
+ CLI-016 ,Empresa Fictícia 16,contato16@empresa-ficticia.example,Niterói,rj,17/08/2026
+CLI-017,Empresa Fictícia 17,contato17@empresa-ficticia.example,Balneário Camboriú,SC,2026-09-18
+CLI-018,  EMPRESA FICTÍCIA 18  ,CONTATO18@EMPRESA-FICTICIA.EXAMPLE,Belo Horizonte,mg,19-01-2026
+CLI-019,Empresa Fictícia 19,contato19@empresa-ficticia.example,São José dos Campos,SP,2026/02/20
+ CLI-020 ,Empresa Fictícia 20,contato20@empresa-ficticia.example, campinas ,sp,21/03/2026
+CLI-021,  EMPRESA FICTÍCIA 21  ,CONTATO21@EMPRESA-FICTICIA.EXAMPLE,Mogi das Cruzes,SP,2026-04-22
+CLI-022,Empresa Fictícia 22,contato22@empresa-ficticia.example,Niterói,rj,23-05-2026
+CLI-023,Empresa Fictícia 23,contato23@empresa-ficticia.example,Balneário Camboriú,SC,2026/06/24
+ CLI-024 ,  EMPRESA FICTÍCIA 24  ,CONTATO24@EMPRESA-FICTICIA.EXAMPLE,Belo Horizonte,mg,25/07/2026
+CLI-025,Empresa Fictícia 25,contato25@empresa-ficticia.example, são josé dos campos ,SP,2026-08-26
+CLI-026,Empresa Fictícia 26,contato26@empresa-ficticia.example,Campinas,sp,27-09-2026
+CLI-027,  EMPRESA FICTÍCIA 27  ,CONTATO27@EMPRESA-FICTICIA.EXAMPLE,Mogi das Cruzes,SP,2026/01/01
+ CLI-028 ,Empresa Fictícia 28,contato28@empresa-ficticia.example,Niterói,rj,02/02/2026
+CLI-029,Empresa Fictícia 29,contato29@empresa-ficticia.example,Balneário Camboriú,SC,2026-03-03
+CLI-030,  EMPRESA FICTÍCIA 30  ,CONTATO30@EMPRESA-FICTICIA.EXAMPLE, belo horizonte ,mg,04-04-2026
+CLI-001,Empresa Fictícia 01,contato01@empresa-ficticia.example,São José dos Campos,SP,2026-02-02
+CLI-002,Empresa Fictícia 02,contato02@empresa-ficticia.example,Campinas,sp,03-03-2026
+CLI-003,Nome Conflitante Fictício,CONTATO03@EMPRESA-FICTICIA.EXAMPLE,Mogi das Cruzes,SP,2026/04/04
+CLI-901,Sem Email Válido,nao-e-email,Campinas,SP,01/10/2026
+CLI-902,Email Quebrado,a@b,Campinas,SP,2026-10-01
+CLI-903,,semnome@empresa-ficticia.example,Campinas,SP,01/10/2026
+CLI-904,Estado Errado,uf@empresa-ficticia.example,Campinas,XX,01/10/2026
+CLI-905,Data Errada,data@empresa-ficticia.example,Campinas,SP,31/02/2026
